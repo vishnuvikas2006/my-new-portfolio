@@ -61,4 +61,4 @@ Put optional certificate previews in `public/certificates/`. Without an image, a
 
 ## Change the favicon
 
-The favicon uses `public/favicon/favicon.svg`. Replace that file to update the browser icon.
+The favicon uses `public/favicon/favicon.png`. Replace that file to update the browser icon.
